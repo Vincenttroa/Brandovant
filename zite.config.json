@@ -1,0 +1,18 @@
+{
+  "runtime": "start",
+  "project": {
+    "name": "Brandovant Lab Client Portal",
+    "basePublicIdentifier": "a217a4eb1346d9fc"
+  },
+  "envVars": {
+    "ZITE_SETUP_KEY": {
+      "description": "One-time owner setup key used to create the first portal admin at /setup"
+    }
+  },
+  "integrations": {
+    "openai": {
+      "type": "openai",
+      "connectionId": "svc_594035"
+    }
+  }
+}

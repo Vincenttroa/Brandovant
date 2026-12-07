@@ -1,0 +1,31 @@
+{
+  "id": "spkd88mqnx",
+  "accessMode": "external",
+  "envVars": {
+    "ZITE_SETUP_KEY": {
+      "description": "One-time owner setup key used to create the first portal admin at /setup"
+    }
+  },
+  "pwaSettings": {
+    "enabled": true,
+    "title": "Brandovant Lab Client Portal",
+    "appIconUrl": "https://images.fillout.com/orgid-943248/flowpublicid-spkd88mqnx/pwa/747c37b4947b363e/source-1a84be4fa08d5f41df4ba64f740c1e8b",
+    "icons": {
+      "icon192Url": "https://images.fillout.com/orgid-943248/flowpublicid-spkd88mqnx/pwa/747c37b4947b363e/icon-192.png",
+      "icon512Url": "https://images.fillout.com/orgid-943248/flowpublicid-spkd88mqnx/pwa/747c37b4947b363e/icon-512.png",
+      "appleTouchIconUrl": "https://images.fillout.com/orgid-943248/flowpublicid-spkd88mqnx/pwa/747c37b4947b363e/apple-touch-icon.png",
+      "favicon32Url": "https://images.fillout.com/orgid-943248/flowpublicid-spkd88mqnx/pwa/747c37b4947b363e/favicon-32.png"
+    }
+  },
+  "seoSettings": {
+    "title": "Brandovant Lab Client Portal",
+    "description": "",
+    "thumbnailUrl": "https://images.fillout.com/orgid-943248/flowpublicid-spkd88mqnx/widgetid-default/dqH5RZ96MzPxhHpbwZNH8X/HORIZONTAL-LOGO.png",
+    "faviconUrl": "https://images.fillout.com/orgid-943248/flowpublicid-spkd88mqnx/widgetid-default/1pzSxyzxbP9PRVs4vd6qK1/MONOGRAM-LOGO.png"
+  },
+  "integrationSettings": {
+    "openai": {
+      "model": "gpt-4.1-mini"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@project/brandovant-lab-client-portal",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "typecheck": "zitejs check"
+  },
+  "dependencies": {
+    "@types/papaparse": "^5.5.2",
+    "exceljs": "^4.4.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "jszip": "^3.10.1",
+    "openai": "^7.69.0",
+    "papaparse": "^5.7.1",
+    "saxes": "^6.0.0"
+  }
+}
